@@ -1,15 +1,10 @@
-# Proof Points
+# What the agent can show
 
-Marketing Intelligence Agent 2.0 demonstrates:
+If a lead count jumps, I want to know whether more people raised a hand or a CRM sync added contacts. The [event example](https://github.com/silvermanjared-web/growth-architecture-os/blob/main/07-data-dictionaries/lead-and-event-checks.md) shows how I separate those questions. The public agent demonstrates the briefing and review process with safe inputs.
 
-- modular agent orchestration;
-- explicit capability discovery;
-- state-aware workflows;
-- bounded execution contracts;
-- structured receipts;
-- client-neutral interoperability;
-- dry-run-first file operations;
-- source-aware briefing and health scanning;
-- smoke, unit, and security tests.
+- [Capability discovery](src/core/capabilities.py) lists the operations a client can request.
+- [Receipts](src/core/receipts.py) record the outcome the operation reports.
+- [The command line](hub.py) connects briefing, health checks, previews, and audit history.
+- [Client guidance](references/mcp-interoperability.md) explains how to use the same contracts across tools.
 
-This public repository demonstrates reusable patterns. It does not expose private personal-operating-system data, credentials, or integrations.
+Run `npm test` for smoke, unit, and security checks. A passing test verifies the example under its test conditions. A production CRM connection would need its own verification.
