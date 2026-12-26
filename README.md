@@ -29,4 +29,4 @@ The first command runs smoke, unit, and security tests. The second lists the reg
 
 [Client integration](references/mcp-interoperability.md) · [AI reference](docs/ai-operating-system-reference.md) · [Marketing ops toolkit](https://github.com/silvermanjared-web/marketing-ops-toolkit)
 
-[Growth Architecture OS](https://github.com/silvermanjared-web/growth-architecture-os) · [Jared Silverman](https://github.com/silvermanjared-web) · [Repository relationships](FEDERATION.md) · [Security](SECURITY.md) · [Usage terms](USAGE.md)
+[What you can verify](proof-points.md) · [Growth Architecture OS](https://github.com/silvermanjared-web/growth-architecture-os) · [Jared Silverman](https://github.com/silvermanjared-web) · [Repository relationships](FEDERATION.md) · [Security](SECURITY.md) · [Usage terms](USAGE.md)
