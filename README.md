@@ -4,7 +4,7 @@
 
 A campaign report changes overnight. I want to know which numbers moved, what the team should check, and which actions still need a decision.
 
-This Python project brings briefing, health checks, file previews, and audit history into one place. It records what each operation reports so the next person can follow the work.
+Start with the [sample morning briefing](examples/example-run.md). It uses fictional campaign data to show how the team can spot a pacing problem and decide what to check next.
 
 ## Inspect the commands
 
@@ -21,12 +21,12 @@ The first command runs smoke, unit, and security tests. The second lists the reg
 | Investigate a change | `health.scan` | Which sources were checked? |
 | Review proposed moves | `files.organize.preview` | Which files would move? |
 | Apply approved changes | `files.organize.apply` | Check the preview and the scope first. |
-| Reconstruct a run | `system.audit` | Compare the recorded actions with the result. |
+| Check system health | `system.audit` | Are configuration files missing? Have unexpected agents appeared? |
 
 ## Use the command line
 
 [hub.py](hub.py) supports `briefing`, `scan`, `organize`, `mode morning`, and `audit`. Inspect local configuration and permissions before using connected services. The separate `clean --confirm` command changes files. Keep it out of a read-only review.
 
-[Client integration](references/mcp-interoperability.md) · [AI reference](docs/ai-operating-system-reference.md) · [Marketing ops toolkit](https://github.com/silvermanjared-web/marketing-ops-toolkit)
+[Client integration](references/mcp-interoperability.md) · [AI reference](docs/ai-operating-system-reference.md) · [Which commands change files?](https://github.com/silvermanjared-web/marketing-ops-toolkit/blob/main/proof-points.md)
 
 [What you can verify](proof-points.md) · [Growth Architecture OS](https://github.com/silvermanjared-web/growth-architecture-os) · [Jared Silverman](https://github.com/silvermanjared-web) · [Repository relationships](FEDERATION.md) · [Security](SECURITY.md) · [Usage terms](USAGE.md)
